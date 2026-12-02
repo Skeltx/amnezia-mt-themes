@@ -1,0 +1,5 @@
+{
+  "themes": [
+    { "id": "test-sunset", "name": "Sunset", "author": "test", "seed": "#FF7043" }
+  ]
+}
